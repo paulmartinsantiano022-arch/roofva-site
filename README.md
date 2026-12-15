@@ -14,4 +14,5 @@ Responses appear in that form's **Responses** tab.
 If you add, remove or rename a question in the Google Form, the field IDs in `assets/site.js` (`GOOGLE_FORM.fields`) must be updated to match.
 
 ## Hosting
-Connected to Netlify. Every push to `main` goes live in about a minute.
+Hosted on GitHub Pages from the `main` branch. Every push to `main` goes live in a minute or two.
+The `CNAME` file holds the custom domain (roofvasolutions.com). Don't delete it.

@@ -1,3 +1,0 @@
-# Plain static site: no build step needed. Netlify serves the files as they are.
-[build]
-  publish = "."
